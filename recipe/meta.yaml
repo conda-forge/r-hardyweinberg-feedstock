@@ -3,7 +3,7 @@
 
 package:
   name: r-hardyweinberg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6498a9af66530ce245a21cf5d7b425dc75507cdb25750b0e7d12028180e2e98b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
